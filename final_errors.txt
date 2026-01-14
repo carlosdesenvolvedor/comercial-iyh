@@ -1,0 +1,28 @@
+﻿
+analysis_final.txt:62:  
+error - 
+'BrowserImplementation' 
+isn't a function - lib\featur
+es\products\presentation\page
+s\market_browser_page.dart:23
+0:20 - 
+invocation_of_non_function
+analysis_final.txt:63:  
+error - The name 
+'BrowserImplementation' is 
+defined in the libraries 'pac
+kage:sistema_iyh/features/pro
+ducts/presentation/pages/brow
+ser/browser_interface.dart' 
+and 'package:sistema_iyh/feat
+ures/products/presentation/pa
+ges/browser/browser_stub.dart
+ (via package:sistema_iyh/fea
+tures/products/presentation/p
+ages/browser/browser_adapter.
+dart)' - lib\features\product
+s\presentation\pages\market_b
+rowser_page.dart:230:20 - 
+ambiguous_import
+
+

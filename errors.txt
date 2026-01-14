@@ -1,0 +1,59 @@
+﻿
+analysis_utf8.txt:77:  error 
+- Classes can only extend 
+other classes - lib\features\
+products\presentation\provide
+rs\comparison_providers.dart:
+19:34 - extends_non_class
+analysis_utf8.txt:78:  error 
+- Too many positional 
+arguments: 0 expected, but 1 
+found - lib\features\products
+\presentation\providers\compa
+rison_providers.dart:20:32 - 
+extra_positional_arguments
+analysis_utf8.txt:79:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:23:5 - 
+undefined_identifier
+analysis_utf8.txt:80:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:23:17 - 
+undefined_identifier
+analysis_utf8.txt:81:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:27:5 - 
+undefined_identifier
+analysis_utf8.txt:82:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:31:5 - 
+undefined_identifier
+analysis_utf8.txt:83:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:32:27 - 
+undefined_identifier
+analysis_utf8.txt:84:  error 
+- Undefined name 'state' - li
+b\features\products\presentat
+ion\providers\comparison_prov
+iders.dart:33:25 - 
+undefined_identifier
+analysis_utf8.txt:85:  error 
+- The function 
+'StateNotifierProvider' 
+isn't defined - lib\features\
+products\presentation\provide
+rs\comparison_providers.dart:
+38:28 - undefined_function
+
+

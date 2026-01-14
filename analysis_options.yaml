@@ -1,0 +1,9 @@
+
+analyzer:
+  errors:
+    invalid_annotation_target: ignore
+    non_abstract_class_inherits_abstract_member: ignore
+
+linter:
+  rules:
+    # helper rules
